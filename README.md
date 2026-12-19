@@ -22,6 +22,15 @@ From the front you see 你 (you). Turn 90° and you see 我 (me). Every bead sta
 </p>
 <p align="center"><a href="https://narmi924.github.io/zerolang-demos/faces.html#en">Play Duet</a> &nbsp; <a href="faces.hex">195-byte Wasm core</a></p>
 
+## Resonance
+
+Change the pitch and watch 65,536 grains of sand trace the places where a vibrating plate barely moves. Try dragging a finger through the pattern at 416 Hz.
+
+<p align="center">
+  <a href="https://narmi924.github.io/zerolang-demos/resonance.html#en"><img src="resonance.gif" alt="Play Resonance. Sand forms a four-lobed flower, scatters and gathers into a ring crossed by two diagonals."></a>
+</p>
+<p align="center"><a href="https://narmi924.github.io/zerolang-demos/resonance.html#en">Play Resonance</a> &nbsp; <a href="resonance.hex">248-byte Wasm core</a></p>
+
 ---
 
 Have another experiment? We'd love to try it. Send a pull request to [this fork's `demos` branch](https://github.com/narmi924/zerolang-demos/tree/demos) with a playable example and its hand-written `.hex` source.

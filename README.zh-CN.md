@@ -22,6 +22,15 @@
 </p>
 <p align="center"><a href="https://narmi924.github.io/zerolang-demos/faces.html#zh">试玩双面</a> &nbsp; <a href="faces.hex">195 字节的 Wasm 核心</a></p>
 
+## 共振
+
+65,536 颗沙粒聚在金属板上振动最弱的地方。换个音高，花纹就变了。试试在 416 Hz 时划开那朵四瓣花，看它重新合拢。
+
+<p align="center">
+  <a href="https://narmi924.github.io/zerolang-demos/resonance.html#zh"><img src="resonance.gif" alt="试玩共振。沙粒聚成四瓣花，散开后又围成一道被对角线穿过的圆环。"></a>
+</p>
+<p align="center"><a href="https://narmi924.github.io/zerolang-demos/resonance.html#zh">试玩共振</a> &nbsp; <a href="resonance.hex">248 字节的 Wasm 核心</a></p>
+
 ---
 
 还有什么有趣的玩法？欢迎向[本仓库的 `demos` 分支](https://github.com/narmi924/zerolang-demos/tree/demos) 提交 PR，带上能直接试玩的作品和手写的 `.hex` 源码。
