@@ -1,0 +1,27 @@
+; Two orthogonal silhouettes -> one rigid point sculpture.
+; Per input row: count followed by the occupied columns. One page per view.
+; Each point pairs one front column with one side column at the same height.
+; Cycle through the shorter row so every occupied column appears at least once.
+0000: 00 61 73 6d 01 00 00 00
+0008: 01 05 01 60 00 01 7f
+000f: 03 02 01 00
+0013: 05 04 01 01 06 06
+0019: 07 12 02 06 6d 65 6d 6f 72 79 02 00
+0025: 05 63 61 72 76 65 00 00                   ; carve() -> count
+002d: 0a 93 01 01 90 01
+0033: 01 06 7f 02 40 03 40                      ; index, row, a, b, column, count
+003a: 20 00 41 80 80 04 4f 0d 01                ; fixed upper bound of 65536
+0043: 20 00 41 80 fe 03 71 22 01 2d 00 00 21 02
+0051: 20 01 2d 00 80 80 04 21 03
+005a: 20 00 41 ff 01 71 21 04
+0062: 20 02 20 03 6c 04 40                      ; both rows have ink
+0069: 20 04 20 02 49 20 04 20 03 49 72 04 40    ; column < max(a,b)
+0076: 20 05 41 ff ff 03 71 41 02 74             ; output byte index
+0080: 20 01                                     ; y << 8
+0082: 20 01 20 04 20 02 70 41 ff 01 71 6a 2d 00 01 72 ; x
+0092: 20 01 20 04 20 03 70 41 ff 01 71 6a 2d 00 81 80 04 41 10 74 72 ; z << 16
+00a7: 36 02 80 80 08                            ; store xyz in page 2 onward
+00ac: 20 05 41 01 6a 21 05
+00b3: 0b 0b
+00b5: 20 00 41 01 6a 21 00
+00bc: 0c 00 0b 0b 20 05 0b

@@ -1,0 +1,29 @@
+; Two time slices. The low bit of the argument selects the read slice.
+; The same recurrence runs in both directions. 512 columns, 288 rows, fixed edges.
+0000: 00 61 73 6d 01 00 00 00
+0008: 01 05 01 60 01 7f 00                      ; (i32) -> ()
+000f: 03 02 01 00
+0013: 05 04 01 01 14 14                         ; 20 pages, fixed
+0019: 07 11
+001b: 02 04 73 74 65 70 00 00                   ; step
+0023: 06 6d 65 6d 6f 72 79 02 00                ; memory
+002c: 0a 7a 01 78
+0030: 01 03 7f                                  ; offset, current, other
+0033: 02 40
+0035: 03 40
+0037: 20 01
+0039: 41 80 80 24                               ; 589824 bytes per field
+003d: 4f 0d 01
+0040: 20 01 41 80 80 28 41 00 20 00 1b 6a 21 02 ; current plane
+004e: 20 01 41 00 41 80 80 28 20 00 1b 6a 22 03 ; replacement plane
+005c: 20 02 28 02 00                            ; north
+0061: 20 02 28 02 fc 0f 6a                      ; west
+0068: 20 02 28 02 84 10 6a                      ; east
+006f: 20 02 28 02 80 20 6a                      ; south
+0076: 41 02 6a 41 02 75                         ; rounded average
+007c: 20 02 28 02 80 10 6a                      ; plus current displacement
+0083: 20 03 28 02 80 10 6b                      ; minus the other time slice
+008a: 20 01 41 fc 0f 71 41 04 6b 41 f8 0f 49 6c ; pin both sides
+0098: 36 02 80 10
+009c: 20 01 41 04 6a 21 01
+00a3: 0c 00 0b 0b 0b
